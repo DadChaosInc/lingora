@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dadchaosinc.github.io/lingora/sitemap.xml
