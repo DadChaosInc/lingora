@@ -7,6 +7,8 @@
   <meta name="description" content="Independent, research-based guides to language courses, starting with an honest overview of Rocket Languages. Hands-on testing is still to come.">
   <link rel="canonical" href="https://dadchaosinc.github.io/lingora/index.html">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <meta property="og:title" content="Lingora — Clear guides to language courses">
   <meta property="og:description" content="Independent, research-based guides to language courses, starting with an honest overview of Rocket Languages. Hands-on testing is still to come.">
@@ -25,7 +27,7 @@
   "description": "Independent guides to language-learning courses."
 }</script>
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
@@ -54,48 +56,138 @@
   <main id="main" class="wrap">
     <section class="hero">
       <div class="hero-grid">
-        <div>
-          <p class="eyebrow">Independent language-course guides</p>
-          <h1>Clear answers before you pay for a language course</h1>
-          <p class="lede">Lingora explains what a course costs, what you actually get, and when a free app may be enough. We start with public, checkable facts, and we say so when we have not yet used a product ourselves.</p>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Independent language-course guides</p>
+          <h1>Learn for the <span class="hl">conversations</span> you actually want to have.</h1>
+          <p class="lede">Maybe you want to travel without pointing at menus, catch up with family, or feel more confident at work. Lingora compares what language courses cost and what they actually teach, using public, sourced facts, and tells you when a free app may be enough. We also say so when we have not yet used a product ourselves.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="articles/rocket-languages-review.html">Read the Rocket Languages review</a>
-            <a class="btn btn-secondary" href="about.html">How we work</a>
+            <a class="btn btn-primary" href="articles/rocket-languages-review.html"><span>Read the Rocket Languages <span class="nowrap">review &rarr;</span></span></a>
+            <a class="btn btn-secondary" href="articles/rocket-languages-vs-duolingo.html">Compare vs Duolingo</a>
           </div>
         </div>
-        <img class="hero-art" src="images/hero.svg" width="640" height="480" alt="Illustration of a language-learning notebook, vocabulary cards, and headphones">
+        <figure class="hero-figure">
+          <img class="hero-img" src="images/hero-cafe.webp" width="1152" height="864" alt="Illustration of a smiling traveler with a backpack at a sunny outdoor cafe table, chatting with a friendly barista who brings a cup of coffee." fetchpriority="high" decoding="async">
+          <span class="hero-pill hero-pill-1" aria-hidden="true"><span class="pill-dot dot-coral"></span>Real-life goals</span>
+          <span class="hero-pill hero-pill-2" aria-hidden="true"><span class="pill-dot dot-mint"></span>Honest comparisons</span>
+        </figure>
       </div>
     </section>
-    <aside class="disclosure" role="note"><p><strong>Affiliate disclosure:</strong> Lingora is reader-supported. Some links on this page, marked as affiliate links, go to Rocket Languages or its partners. If you buy through one of those links, we may earn a commission at no extra cost to you. We have not yet completed a hands-on test of the course. See our <a href="disclosure.html">Affiliate Disclosure</a>.</p></aside>
-    <h2 class="section-title">Start here</h2>
+    <aside class="disclosure" role="note"><p><strong>Affiliate disclosure:</strong> Lingora is reader-supported. Some links on this page, marked as affiliate links, go to Rocket Languages or its partners. If you buy through one of those links, we may earn a commission at no extra cost to you. See our <a href="disclosure.html">Affiliate Disclosure</a>.</p></aside>
+    <section class="quick-facts" aria-labelledby="facts-heading">
+      <h2 id="facts-heading" class="visually-hidden">Rocket Languages quick facts</h2>
+      <ul class="fact-strip">
+        <li class="fact"><span class="fact-value">$149.95</span><span class="fact-label">Rocket Level 1, one time, lifetime access</span></li>
+        <li class="fact"><span class="fact-value">60-day</span><span class="fact-label">Money-back guarantee on website purchases</span></li>
+        <li class="fact"><span class="fact-value">14 courses</span><span class="fact-label">On Rocket&rsquo;s official pricing page</span></li>
+        <li class="fact"><span class="fact-value">Free trial</span><span class="fact-label">Selected lessons; Rocket says no credit card is required</span></li>
+      </ul>
+      <p class="fact-source">Rocket Languages official website prices and policies, checked November 27, 2026. Prices exclude sales tax or VAT; some courses differ (Rocket English was $99.95). <a href="articles/rocket-languages-review.html#pricing">See pricing details</a>.</p>
+    </section>
+    <section class="band band-goals" aria-labelledby="goals-heading">
+      <div class="section-head">
+        <p class="kicker">Start with your reason</p>
+        <h2 id="goals-heading">Why are you learning?</h2>
+        <p class="section-sub">The right course depends on what you want to do with the language. Here is what to look for, based on your goal.</p>
+      </div>
+      <div class="goal-grid">
+        <article class="goal-card tone-coral">
+          <div class="goal-media"><img src="images/goal-travel.webp" width="800" height="600" alt="Illustration of two smiling travelers on a sunny street by a stone archway while a friendly local points toward a market stall."></div>
+          <div class="goal-body">
+            <h3>Travel &amp; food</h3>
+            <p>Ordering confidently, asking directions, and enjoying the trip instead of pointing at menus. Look for spoken audio and practical dialogues.</p>
+            <a class="card-link" href="articles/rocket-languages-review.html">See how Rocket handles audio <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+        <article class="goal-card tone-violet">
+          <div class="goal-media"><img src="images/goal-family.webp" width="800" height="600" alt="Illustration of a multigenerational family laughing together around a dinner table with shared dishes."></div>
+          <div class="goal-body">
+            <h3>Family &amp; roots</h3>
+            <p>Understanding stories around the table and keeping a language alive across generations. Look for natural speech, culture notes, and flexible pacing.</p>
+            <a class="card-link" href="articles/rocket-languages-vs-duolingo.html">Compare courses vs apps <span class="arrow nowrap-arrow" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+        <article class="goal-card tone-mint">
+          <div class="goal-media"><img src="images/goal-everyday.webp" width="800" height="600" alt="Illustration of a smiling person wearing headphones at a sunny table, practicing with a laptop, a notebook, and a coffee mug."></div>
+          <div class="goal-body">
+            <h3>Work &amp; everyday confidence</h3>
+            <p>Building a steady habit that sticks&mdash;whether for your career, neighbors, or personal growth. Decide when paid structure beats a free app.</p>
+            <a class="card-link" href="articles/are-paid-language-courses-worth-it.html">Read the paid vs free guide <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="band band-compare" aria-labelledby="compare-heading">
+      <div class="section-head"><p class="kicker">Quick comparison</p><h2 id="compare-heading">Rocket Languages vs Duolingo vs free self-study</h2><p class="section-sub">Three different ways to learn, side by side. Based on official pages and public sources checked November 27, 2026.</p></div>
+      <div class="table-wrap cmp-wrap" role="region" aria-label="Quick comparison table">
+        <table class="cmp-table">
+          <caption class="visually-hidden">Quick comparison of Rocket Languages, Duolingo, and free self-study</caption>
+          <thead>
+            <tr><th scope="col">Topic</th><th scope="col" class="col-rocket">Rocket Languages</th><th scope="col">Duolingo</th><th scope="col">Free self-study</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Pricing model</th><td data-label="Rocket Languages">One-time purchase with advertised lifetime access; optional six-month payment plan on some courses</td><td data-label="Duolingo">Free access to the same lesson content; Super Duolingo is an auto-renewing subscription unless canceled</td><td data-label="Free self-study">Free tools can cover vocabulary, basic grammar patterns, and a daily reminder to show up</td></tr>
+            <tr><th scope="row">Speaking &amp; audio</th><td data-label="Rocket Languages">Longer podcast-style audio (about 30 minutes, per Rocket), plus grammar, culture, drills, and, for some languages, writing</td><td data-label="Duolingo">Short, gamified exercises with streaks and, on many mobile accounts, a hearts or energy limit unless you subscribe</td><td data-label="Free self-study">Varies by resource. More speaking or listening work, such as longer audio or live tutors, is often what people feel is missing from a free app</td></tr>
+            <tr><th scope="row">Refund policy</th><td data-label="Rocket Languages">60-day, no-questions money-back guarantee on website purchases; iOS app purchases typically follow Apple&rsquo;s shorter policy</td><td data-label="Duolingo">Subscription cancellation stops renewal; refund rules depend on the platform</td><td data-label="Free self-study">Not applicable: nothing to buy</td></tr>
+            <tr><th scope="row">Best for</th><td data-label="Rocket Languages">Learners who already know which of its 14 courses they want and prefer one structured program with longer audio and explicit grammar</td><td data-label="Duolingo">People who want a free way to begin, like short sessions, may switch languages, or are not ready to spend $150 or more</td><td data-label="Free self-study">Beginners building basics, and anyone who has not yet tried a free option</td></tr>
+            <tr class="cmp-next"><th scope="row">Next step</th><td data-label="Rocket Languages"><a href="articles/rocket-languages-review.html">Read review <span aria-hidden="true">&rarr;</span></a></td><td data-label="Duolingo"><a href="articles/rocket-languages-vs-duolingo.html">Read comparison <span aria-hidden="true">&rarr;</span></a></td><td data-label="Free self-study"><a href="articles/are-paid-language-courses-worth-it.html">See worth-it guide <span aria-hidden="true">&rarr;</span></a></td></tr>
+          </tbody>
+        </table>
+      </div>
+          </section>
+    <section class="band band-guides" aria-labelledby="start-here">
+    <div class="section-head"><p class="kicker">Our guides</p><h2 class="section-title" id="start-here">Start here</h2><p class="section-sub">Three short, sourced guides to help you compare before you spend.</p></div>
     <div class="card-grid three">
-      <article class="card">
+      <article class="card guide-card tone-violet">
+        <div class="card-top"><span class="card-icon icon-violet"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/><path d="M8 10.5h5M10.5 8v5"/></svg></span><span class="card-kicker">Review</span></div>
         <h3>Rocket Languages review</h3>
         <p>An honest overview of pricing, the 60-day refund, course structure, and ratings — based on official pages we checked on November 27, 2026. A hands-on update is coming.</p>
-        <a class="card-link" href="articles/rocket-languages-review.html">Read the review</a>
+        <a class="card-link" href="articles/rocket-languages-review.html">Read the review <span class="arrow" aria-hidden="true">&rarr;</span></a>
       </article>
-      <article class="card">
+      <article class="card guide-card tone-coral">
+        <div class="card-top"><span class="card-icon icon-coral"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h11v8H8l-3 3v-3H3z"/><path d="M10 9h11v8h-2v3l-3-3h-6"/></svg></span><span class="card-kicker">Comparison</span></div>
         <h3>Rocket Languages vs Duolingo</h3>
         <p>These are different products: a one-time structured course versus a free, gamified app with an optional subscription. We compare what each one is for.</p>
-        <a class="card-link" href="articles/rocket-languages-vs-duolingo.html">Read the comparison</a>
+        <a class="card-link" href="articles/rocket-languages-vs-duolingo.html">Read the comparison <span class="arrow" aria-hidden="true">&rarr;</span></a>
       </article>
-      <article class="card">
+      <article class="card guide-card tone-mint">
+        <div class="card-top"><span class="card-icon icon-mint"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/><path d="M8 21h8"/></svg></span><span class="card-kicker">Decision guide</span></div>
         <h3>Are paid language courses worth it?</h3>
         <p>A practical way to decide, using published research on apps and paid study — and a reminder that a higher price does not guarantee fluency.</p>
-        <a class="card-link" href="articles/are-paid-language-courses-worth-it.html">Read the guide</a>
+        <a class="card-link" href="articles/are-paid-language-courses-worth-it.html">Read the guide <span class="arrow" aria-hidden="true">&rarr;</span></a>
       </article>
     </div>
-    <h2>What you should know up front</h2>
+    </section>
+    <section class="band band-know" aria-labelledby="know-heading">
+    <div class="section-head center"><p class="kicker">Straight talk</p><h2 id="know-heading">What you should know up front</h2></div>
     <div class="split">
-      <div class="card">
+      <div class="card promise-card tone-sun">
+        <span class="card-icon icon-sun" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
         <h3>We do not invent experience</h3>
         <p>This first version of the site is a documented overview. We have not finished a hands-on test of Rocket Languages. When we do, we will date the update and say exactly what we used.</p>
       </div>
-      <div class="card">
+      <div class="card promise-card tone-sky">
+        <span class="card-icon icon-sky" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></span>
         <h3>Affiliate links are not live yet</h3>
         <p>Buy buttons are not live yet, while our Rocket Languages partner application is pending. Every affiliate link will stay clearly disclosed.</p>
       </div>
     </div>
+    </section>
+    <section class="ready" aria-labelledby="ready-heading">
+      <div class="ready-inner">
+        <p class="kicker">Ready to decide?</p>
+        <h2 id="ready-heading">Pick the guide that matches your question</h2>
+        <p class="ready-text">Start with the full Rocket Languages review, or see how it compares with Duolingo. Either way, you will know what it costs and what you get before you spend.</p>
+        <div class="btn-row ready-btns">
+          <a class="btn btn-primary" href="articles/rocket-languages-review.html"><span>Read the Rocket Languages <span class="nowrap">review &rarr;</span></span></a>
+          <a class="btn btn-secondary" href="articles/rocket-languages-vs-duolingo.html">Compare Rocket vs Duolingo</a>
+        </div>
+        <ul class="reassure">
+          <li>60-day money-back guarantee on Rocket website purchases</li>
+          <li>One-time purchase with advertised lifetime access</li>
+          <li>Free trial of selected lessons</li>
+        </ul>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="footer-inner">
